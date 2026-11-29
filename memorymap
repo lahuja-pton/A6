@@ -1,5 +1,6 @@
 Lakshit Ahuja
 
+TEXT:
 Prolog
 0x4007c4 <readString>:	stp	x19, x20, [sp, #-80]!
 0x4007c8 <readString+4>:	stp	x21, x30, [sp, #16]
@@ -104,3 +105,58 @@ Epilog and return 0
 0x4008c4 <main+104>:	mov	w0, #0x0                   	// #0
 0x4008c8 <main+108>:	ldp	x19, x30, [sp], #16
 0x4008cc <main+112>:	ret
+
+DATA:
+Address (in hex), Content (in hex), Description
+0x420044          0x44              letter grade of student, initially 'D'
+
+BSS:
+Address (in hex), Description
+0x420058          character at index 0 of names array
+0x420059          character at index 1 of names array
+0x420060          character at index 2 of names array
+0x420061          character at index 3 of names array
+0x420062          character at index 4 of names array
+0x420063          character at index 5 of names array
+0x420064          character at index 6 of names array
+0x420065          character at index 7 of names array
+0x420066          character at index 8 of names array
+0x420067          character at index 9 of names array
+0x420068          character at index 10 of names array
+0x420069          character at index 11 of names array
+0x420070          character at index 12 of names array
+0x420071          character at index 13 of names array
+0x420072          character at index 14 of names array
+0x420073          character at index 15 of names array
+0x420074          character at index 16 of names array
+0x420075          character at index 17 of names array
+0x420076          character at index 18 of names array
+0x420077          character at index 19 of names array
+0x420078          character at index 20 of names array
+0x420079          character at index 21 of names array
+0x420080          character at index 22 of names array
+0x420081          character at index 23 of names array
+0x420082          character at index 24 of names array
+0x420083          character at index 25 of names array
+0x420084          character at index 26 of names array
+0x420085          character at index 27 of names array
+0x420086          character at index 28 of names array
+0x420087          character at index 29 of names array
+0x420088          character at index 30 of names array
+0x420089          character at index 31 of names array
+0x420090          character at index 32 of names array
+0x420091          character at index 33 of names array
+0x420092          character at index 34 of names array
+0x420093          character at index 35 of names array
+0x420094          character at index 36 of names array
+0x420095          character at index 37 of names array
+0x420096          character at index 38 of names array
+0x420097          character at index 39 of names array
+0x420098          character at index 40 of names array
+0x420099          character at index 41 of names array
+0x420100          character at index 42 of names array
+0x420101          character at index 43 of names array
+0x420102          character at index 44 of names array
+0x420103          character at index 45 of names array
+0x420104          character at index 46 of names array
+0x420105          character at index 47 of names array
