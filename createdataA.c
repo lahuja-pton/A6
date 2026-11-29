@@ -41,7 +41,7 @@ int main() {
                                        + 3 * sizeof(unsigned int));
     fwrite(&uiData, sizeof (unsigned int), 1, psFile);
 
-    for (i = 0; i < (48 - 14 - 4 * sizeof(unsigned int) - padding); i++)
+    for (i = 0; i < (48 - sizeof(name) - padding - 4 * sizeof(unsigned int)); i++)
         putc('\0', psFile);
 
     ulData = 0x420058 + sizeof(name) + padding;
