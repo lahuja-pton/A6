@@ -17,10 +17,11 @@ int main() {
     size_t i, padding;
     unsigned long ulData;
     unsigned int uiData;
+    char name[] = "Lakshit Ahuja";
+    
     psFile = fopen("dataA", "w");
 
     /* Name initially written with null terminating character. */
-    char name[] = "Lakshit Ahuja";
     fprintf(psFile, name);
 
     padding = (48 - (sizeof(name) - 1)) % 4;
