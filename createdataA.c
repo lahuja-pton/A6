@@ -44,7 +44,7 @@ int main() {
     for (i = 0; i < (48 - 14 - 4 * sizeof(unsigned int) - padding); i++)
         putc('\0', psFile);
 
-    ulData = 0x420066;
+    ulData = 0x420058 + sizeof(name) + padding;
     fwrite(&ulData, sizeof(unsigned long), 1, psFile);
 
     return 0;
