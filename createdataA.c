@@ -24,7 +24,7 @@ int main() {
     /* Name initially written with null terminating character. */
     fprintf(psFile, name);
 
-    padding = (48 - (sizeof(name) - 1)) % 4;
+    padding = (48 - (sizeof(name) + 1)) % 4;
     for (i = 0; i < padding; i++)
         putc('\0', psFile);
 
