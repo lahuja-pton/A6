@@ -17,7 +17,7 @@ int main() {
     size_t i;
     unsigned long ulData;
     unsigned int uiData;
-    psFile = fopen("dataB", "w");
+    psFile = fopen("dataA", "w");
 
     /* Name initially written with null terminating character. */
     fprintf(psFile, "Lakshit Ahuja");
@@ -26,7 +26,7 @@ int main() {
     uiData = MiniAssembler_mov(1, 0x420044);
     fwrite(&uiData, sizeof (unsigned int), 1, psFile);
 
-    uiData = MiniAssembler_mov(0, 0x41);
+    uiData = MiniAssembler_mov(0, 0x41)
     fwrite(&uiData, sizeof (unsigned int), 1, psFile);
     
     uiData = MiniAssembler_strb(0, 1);
