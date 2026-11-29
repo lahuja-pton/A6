@@ -14,14 +14,17 @@
 /* writes to file dataB. Returns 0 for success. */
 int main() {
     FILE *psFile;
-    size_t i;
+    size_t i, padding;
     unsigned long ulData;
     unsigned int uiData;
     psFile = fopen("dataA", "w");
 
     /* Name initially written with null terminating character. */
     fprintf(psFile, "Lakshit Ahuja");
-    putc('\0', psFile);
+
+    padding = (48 - 13) % 4;
+    for (i = 0; i < padding; i++)
+        putc('\0', psFile);
 
     uiData = MiniAssembler_mov(1, 0x44);
     fwrite(&uiData, sizeof (unsigned int), 1, psFile);
@@ -35,7 +38,7 @@ int main() {
     uiData = MiniAssembler_mov(30, 0x40089c);
     fwrite(&uiData, sizeof (unsigned int), 1, psFile);
 
-    for (i = 0; i < (48 - 14 - 4 * sizeof(unsigned int)); i++)
+    for (i = 0; i < (48 - 14 - 4 * sizeof(unsigned int) - padding); i++)
         putc('\0', psFile);
 
     ulData = 0x420066;
