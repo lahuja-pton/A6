@@ -29,7 +29,7 @@ static void setField(unsigned int uiSrc, unsigned int uiSrcStartBit,
 
 unsigned int MiniAssembler_mov(unsigned int uiReg, int iImmed)
 {
-   unsigned int ret = 0b10100101 << 23;
+   unsigned int ret = 0x52800000;
    setField(iImmed, 0, &ret, 5, 16);
    setField(uiReg, 0, &ret, 0, 5);
    return ret;
@@ -63,7 +63,7 @@ unsigned int MiniAssembler_adr(unsigned int uiReg, unsigned long ulAddr,
 unsigned int MiniAssembler_strb(unsigned int uiFromReg,
    unsigned int uiToReg)
 {
-   unsigned int ret = 0b11100100 << 22;
+   unsigned int ret = 0x39000000;
    setField(uiFromReg, 0, &ret, 0, 5);
    setField(uiToReg, 0, &ret, 5, 5);
    return ret;
@@ -74,7 +74,7 @@ unsigned int MiniAssembler_strb(unsigned int uiFromReg,
 unsigned int MiniAssembler_b(unsigned long ulAddr,
    unsigned long ulAddrOfThisInstr)
 {
-   unsigned int ret = 0b00101 << 26;
+   unsigned int ret = 0x14000000;
    setField((ulAddr - ulAddrOfThisInstr) >> 2, 0, &ret, 0, 26);
    return ret;
 }
