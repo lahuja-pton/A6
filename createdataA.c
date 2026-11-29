@@ -14,7 +14,7 @@
 /* writes to file dataB. Returns 0 for success. */
 int main() {
     FILE *psFile;
-    int i;
+    size_t i;
     unsigned long ulData;
     unsigned int uiData;
     psFile = fopen("dataB", "w");
