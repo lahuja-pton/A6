@@ -34,7 +34,7 @@ int main() {
     uiData = MiniAssembler_mov(0, 0x41);
     fwrite(&uiData, sizeof (unsigned int), 1, psFile);
     
-    uiData = MiniAssembler_strb(0, 1);
+    uiData = MiniAssembler_strb(1, 0);
     fwrite(&uiData, sizeof (unsigned int), 1, psFile);
 
     uiData = MiniAssembler_b(0x40089c, 0x420058 + sizeof(name) + padding
