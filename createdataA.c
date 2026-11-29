@@ -23,7 +23,7 @@ int main() {
     fprintf(psFile, "Lakshit Ahuja");
     putc('\0', psFile);
 
-    uiData = MiniAssembler_mov(1, 0x420044);
+    uiData = MiniAssembler_mov(1, 0x44);
     fwrite(&uiData, sizeof (unsigned int), 1, psFile);
 
     uiData = MiniAssembler_mov(0, 0x41);
