@@ -18,6 +18,7 @@ int main(void) {
     }
 
     shellcode_addr = 0x420058UL + sizeof(name) + padding;
+    printf("%lu\n", shellcode_addr);
 
     /* 1. mov w1, #0x41 ('A') */
     pc_addr = shellcode_addr;
