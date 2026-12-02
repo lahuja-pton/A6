@@ -8,7 +8,7 @@ int main(void) {
     unsigned int uiData;
     char name[] = "Lakshit";
 
-    psFile = fopen("dataA", "w");
+    psFile = fopen("dataAplus", "w");
 
     /* Write name and null terminator, then pad */
     fwrite(name, sizeof(char), sizeof(name), psFile);
