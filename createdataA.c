@@ -1,6 +1,21 @@
+/*--------------------------------------------------------------------*/
+/* createdataA.c                                                      */
+/* Produces a file called dataA that uses injected ARM64 instructions */
+/* to modify the grade-related data in memory. The instructions       */
+/* construct the bytes for an A+ grade and redirect execution to the  */
+/* original program.                                                  */
+/* Author: Lakshit Ahuja                                              */
+/*--------------------------------------------------------------------*/
+
 #include <stdio.h>
 #include "miniassembler.h"
 
+/*
+ * Interactive behavior:
+ * Accepts no command-line arguments and reads no input from stdin.
+ * Writes a binary input payload to the file dataA, writes no output
+ * to stdout, and returns 0 upon successful completion.
+ */
 int main(void) {
     FILE *psFile;
     size_t i, padding;

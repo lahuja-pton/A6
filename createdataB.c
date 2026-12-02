@@ -9,8 +9,12 @@
 
 #include <stdio.h>
 
-
-/* writes to file dataB. Returns 0 for success. */
+/*
+ * Interactive behavior:
+ * Accepts no command-line arguments and reads no input from stdin.
+ * Writes a binary input payload to the file dataB, writes no output
+ * to stdout, and returns 0 upon successful completion.
+ */
 int main() {
     FILE *psFile;
     int i;
@@ -29,5 +33,6 @@ int main() {
     ulData = 0x400890;
     fwrite(&ulData, sizeof(unsigned long), 1, psFile);
 
+    fclose(psFile);
     return 0;
 }

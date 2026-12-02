@@ -1,6 +1,22 @@
+/*--------------------------------------------------------------------*/
+/* createdataAplus.c                                                  */
+/* Produces a file called dataAplus that uses injected ARM64          */
+/* instructions to print an A+ grade in the same format as the        */
+/* grader's normal output. The injected instructions call puts with   */
+/* a string stored in the name buffer, then return execution to the   */
+/* original program before its thank-you message.                     */
+/* Author: Lakshit Ahuja                                              */
+/*--------------------------------------------------------------------*/
+
 #include <stdio.h>
 #include "miniassembler.h"
 
+/*
+ * Interactive behavior:
+ * Accepts no command-line arguments and reads no input from stdin.
+ * Writes a binary input payload to dataAplus, writes no output to
+ * stdout, and returns 0 upon successful completion.
+ */
 int main(void) {
     FILE *psFile;
     size_t i, padding;
