@@ -6,7 +6,7 @@ int main(void) {
     size_t i, padding;
     unsigned long ulData, shellcode_addr, pc_addr;
     unsigned int uiData;
-    char name[] = "Lakshit Ahuja";
+    char name[] = "Lakshit";
 
     psFile = fopen("dataA", "w");
 
