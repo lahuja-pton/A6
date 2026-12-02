@@ -78,3 +78,13 @@ unsigned int MiniAssembler_b(unsigned long ulAddr,
    setField((ulAddr - ulAddrOfThisInstr) >> 2, 0, &ret, 0, 26);
    return ret;
 }
+
+/*--------------------------------------------------------------------*/
+
+unsigned int MiniAssembler_strb_offset(unsigned int uiFromReg,
+   unsigned int uiToReg, unsigned int offset)
+{
+   unsigned int ret = MiniAssembler_strb(uiFromReg, uiToReg);
+   setField(offset, 0, &ret, 10, 8);
+   return ret;
+}

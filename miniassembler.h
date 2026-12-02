@@ -55,6 +55,20 @@ unsigned int MiniAssembler_strb(unsigned int uiFromReg,
 unsigned int MiniAssembler_b(unsigned long ulAddr,
    unsigned long ulAddrOfThisInstr);
 
+/*--------------------------------------------------------------------*/
+
+/* Return the machine language equivalent of 
+   "strb fromreg,[toreg, offset]",
+   where fromreg is a W register, toreg is a X register, and offset is
+   an 12-bit unsigned value.
+
+   Parameters:
+      uiFromReg: the number of fromreg. 0 <= uiFromReg <= 31.
+      uiToReg: the number of toreg.     0 <= uiToReg <= 31.           
+      offset: the address offset        0 <= offset <= 4095           */
+
+unsigned int MiniAssembler_strb_offset(unsigned int uiFromReg,
+   unsigned int uiToReg, unsigned int offset);
 
 
 #endif
